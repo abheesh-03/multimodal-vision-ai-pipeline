@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+torch
+torchvision
+pillow
+numpy
+scikit-learn
+pytest
+requests
+matplotlib
+prometheus-client
